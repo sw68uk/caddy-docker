@@ -1,0 +1,8 @@
+{
+  "title": "Caddy with plugins",
+  "description": "Caddy with my configured plugins",
+  "verify_module": "dns.providers.cloudflare",
+  "alpine_alias": true,
+  "slim": true,
+  "create_release": true
+}
