@@ -1,55 +1,55 @@
 {
-  "last_checked": "2026-12-08T05:14:29.964327+00:00",
+  "last_checked": "2026-12-10T13:37:51.647466+00:00",
   "modules": {
     "github.com/caddy-dns/cloudflare": {
       "repo": "caddy-dns/cloudflare",
       "last_commit_sha": "a8737d095ad5a48ca031cea6ab704057dbc2d250",
-      "last_checked": "2026-12-08T05:14:27.192225+00:00"
+      "last_checked": "2026-12-10T13:37:47.488888+00:00"
     },
     "github.com/WeidiDeng/caddy-cloudflare-ip": {
       "repo": "WeidiDeng/caddy-cloudflare-ip",
       "last_commit_sha": "f53b62aa13cb7ad79c8b47aacc3f2f03989b67e5",
-      "last_checked": "2026-12-08T05:14:27.451179+00:00"
+      "last_checked": "2026-12-10T13:37:48.116165+00:00"
     },
     "github.com/fvbommel/caddy-combine-ip-ranges": {
       "repo": "fvbommel/caddy-combine-ip-ranges",
       "last_commit_sha": "5624d08f5f9e788816bdd877b7c81280c69b434e",
-      "last_checked": "2026-12-08T05:14:27.748352+00:00"
+      "last_checked": "2026-12-10T13:37:48.523986+00:00"
     },
     "github.com/mholt/caddy-ratelimit": {
       "repo": "mholt/caddy-ratelimit",
       "last_commit_sha": "5625512f24f6f59d6f64fb3aafe5eecff0b286db",
-      "last_checked": "2026-12-08T05:14:28.062365+00:00"
+      "last_checked": "2026-12-10T13:37:48.961188+00:00"
     },
     "github.com/abiosoft/caddy-exec": {
       "repo": "abiosoft/caddy-exec",
       "last_commit_sha": "521d8736cb4d1ce7f5b8bf8be6f3a2c9ecad843c",
-      "last_checked": "2026-12-08T05:14:28.411273+00:00"
+      "last_checked": "2026-12-10T13:37:49.375853+00:00"
     },
     "github.com/aksdb/caddy-cgi/v2": {
       "repo": "aksdb/caddy-cgi",
       "last_commit_sha": "8c1c76069394f05a44fb99a91b792d7f6b18e66b",
-      "last_checked": "2026-12-08T05:14:28.689465+00:00"
+      "last_checked": "2026-12-10T13:37:49.843862+00:00"
     },
     "github.com/kirsch33/realip": {
       "repo": "kirsch33/realip",
       "last_commit_sha": "83c6d2c726eeb33b1b33270774dcbf78060bcfc5",
-      "last_checked": "2026-12-08T05:14:29.004053+00:00"
+      "last_checked": "2026-12-10T13:37:50.304377+00:00"
     },
     "github.com/greenpau/caddy-security": {
       "repo": "greenpau/caddy-security",
       "last_commit_sha": "053009de7fe44a135ce2cc6e963434cdcf416e55",
-      "last_checked": "2026-12-08T05:14:29.302268+00:00"
+      "last_checked": "2026-12-10T13:37:50.688463+00:00"
     },
     "github.com/caddyserver/replace-response": {
       "repo": "caddyserver/replace-response",
       "last_commit_sha": "80962887e4c680abfd1b11ce1403fa8cc0fdd3d6",
-      "last_checked": "2026-12-08T05:14:29.650310+00:00"
+      "last_checked": "2026-12-10T13:37:51.141562+00:00"
     },
     "github.com/sillygod/cdp-cache": {
       "repo": "sillygod/cdp-cache",
-      "last_commit_sha": "688faa87758631f0fb0b998c6e32e75386108269",
-      "last_checked": "2026-12-08T05:14:29.964299+00:00"
+      "last_commit_sha": "830ae4fcd4c2bb4fd3518d49d4e42d96d1f1febe",
+      "last_checked": "2026-12-10T13:37:51.647434+00:00"
     }
   }
 }
